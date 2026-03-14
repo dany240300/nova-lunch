@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NovaLaunch</title>
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<img src="https://i.imgur.com/8Km9tLL.png">
+</div>
+
+<nav>
+
+<button class="menu">SERVICIOS</button>
+<button class="menu">BENEFICIOS</button>
+<button class="menu">SOLUCIONES</button>
+
+</nav>
+
+<button class="inicio" onclick="abrirCorreo()">inicio</button>
+
+</header>
+
+
+<section class="hero">
+
+<div class="texto">
+<h1>bienvenidos a<br>nova lunch</h1>
+</div>
+
+<div class="imagen">
+<img src="https://i.imgur.com/8Km9tLL.png">
+<h2>NOVALAUNCH</h2>
+<p>WEB DESIGN</p>
+</div>
+
+</section>
+
+
+<section class="empresas">
+
+<div class="empresa">
+<img src="img/mercadolibre.png" alt="Mercado Libre">
+<button onclick="abrirPanel('Mercado Libre')">1></button>
+</div>
+
+<div class="empresa">
+<img src="img/amazon.png" alt="Amazon">
+<button onclick="abrirPanel('Amazon')">1></button>
+</div>
+
+<div class="empresa">
+<img src="img/lalamove.png" alt="Lalamove">
+<button onclick="abrirPanel('Lalamove')">1></button>
+</div>
+
+<div class="empresa">
+<img src="img/walmart.png" alt="Walmart">
+<button onclick="abrirPanel('Walmart')">1></button>
+</div>
+
+<div class="empresa">
+<img src="img/sams.png" alt="Sams Club">
+<button onclick="abrirPanel('Sams Club')">1></button>
+</div>
+
+</section>
+
+
+<footer>
+
+<div class="redes">
+
+<div class="facebook">f</div>
+<div class="x">x</div>
+<div class="whatsapp">w</div>
+
+</div>
+
+</footer>
+
+
+<!-- PANEL -->
+
+<div class="panel" id="panel">
+
+<h2 id="titulo"></h2>
+<p>Información de la empresa seleccionada.</p>
+
+<button onclick="cerrarPanel()">Cerrar</button>
+
+</div>
+
+
+<!-- CORREO -->
+
+<div class="correo" id="correo">
+
+<h2>Ingresa tu correo</h2>
+
+<input type="email" placeholder="correo@email.com">
+
+<button>Enviar</button>
+
+<button onclick="cerrarCorreo()">Cerrar</button>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
